@@ -1,0 +1,12 @@
+name: AI Model Run
+on: workflow_dispatch
+permissions:
+  contents: read
+  models: read
+jobs:
+  ask-model:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/ai-inference@v1
+        with:
+          prompt: Say hello in one short sentence.
